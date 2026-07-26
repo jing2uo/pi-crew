@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "defaultProvider": "cliproxy",
+  "defaultModel": "gpt-5.6-sol",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-rewind"
+  ],
+  "hideThinkingBlock": false
+}
